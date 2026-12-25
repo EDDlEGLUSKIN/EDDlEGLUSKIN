@@ -1,4 +1,5 @@
-<img src="https://komarev.com/ghpvc/?username=hendrlckeasterman&style=plastic&color=blue&label=ᛝᛪ༙WATCHING&abbreviated=true">
+<p align=center>
+  <img src="https://komarev.com/ghpvc/?username=hendrlckeasterman&style=plastic&color=blue&label=ᛝᛪ༙WATCHING&abbreviated=true">
 </a>
 
 
