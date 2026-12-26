@@ -1,7 +1,8 @@
 <p align=center>
-  <img src="https://komarev.com/ghpvc/?username=hendrlckeasterman&style=plastic&color=blue&label=ᛝᛪ༙WATCHING&abbreviated=true">
+  <img src="https://komarev.com/ghpvc/?username=EDDlEGLUSKIN&style=plastic&color=blue&label=ᛝᛪ༙WATCHING&abbreviated=true">
 </a>
 
+<p align=center> <img src="https://user18050.na.imgto.link/public/20261226/5348be5262e6590c33e92dd0-untitled309-20261225194814.avif" alt="untitled309-20261225194814.avif" />
 
 
 
@@ -12,6 +13,7 @@
   </a>
 </p>
 
+<p align=center> <img src="https://user18050.na.imgto.link/public/20261226/04a62eb06abe4577e6d43b81-untitled307-20261225195339.avif" alt="untitled307-20261225195339.avif" />
 <!--
 **EDDlEGLUSKIN/EDDlEGLUSKIN** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
