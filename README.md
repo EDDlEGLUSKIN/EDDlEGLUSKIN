@@ -4,6 +4,9 @@
 
 <p align=center> <img src="https://user18050.na.imgto.link/public/20261226/de30fb924444065356cf8db1-screenshot-1798246547846-0.avif" alt="screenshot-1798246547846-0.avif" />
 
+<p align=“center”><p align="center">
+<a href=https://github.com/hendrlckeasterman>₍^. .^₎⟆ . MAIN GITHUB ! </a>
+
 <p align=center> <img src="https://user18050.na.imgto.link/public/20261226/5348be5262e6590c33e92dd0-untitled309-20261225194814.avif" alt="untitled309-20261225194814.avif" />
 
 
@@ -13,7 +16,6 @@
   </a>
 </p>
 
-<p align=center> <img src="https://user18050.na.imgto.link/public/20261226/04a62eb06abe4577e6d43b81-untitled307-20261225195339.avif" alt="untitled307-20261225195339.avif" />
 <!--
 **EDDlEGLUSKIN/EDDlEGLUSKIN** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
